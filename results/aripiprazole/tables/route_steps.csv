@@ -1,0 +1,3 @@
+﻿단계,반응 SMILES,반응 유형,정책 확률,출발물질 재고
+1,O=C1CCc2ccc(O)cc2N1.BrCCCCBr>>O=C1CCc2ccc(OCCCCBr)cc2N1,윌리엄슨 에터 합성,0.9379,"7-하이드록시-3,4-다이하이드로퀴놀린-2(1H)-온(ZINC), 1,4-다이브로모뷰테인(ZINC)"
+2,Clc1cccc(N2CCNCC2)c1Cl.O=C1CCc2ccc(OCCCCBr)cc2N1>>O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1,아민 N-알킬화,0.3141,"1-(2,3-다이클로로페닐)피페라진(ZINC), 7-(4-브로모뷰톡시)-3,4-다이하이드로퀴놀린-2(1H)-온(앞 단계 생성물)"

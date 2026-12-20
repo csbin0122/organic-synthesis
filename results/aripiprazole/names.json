@@ -1,0 +1,26 @@
+{
+  "compounds": {
+    "O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1": {"ko": "아리피프라졸", "en": "aripiprazole"},
+    "O=C1CCc2ccc(O)cc2N1": {"ko": "7-하이드록시-3,4-다이하이드로퀴놀린-2(1H)-온", "en": "7-hydroxy-3,4-dihydroquinolin-2(1H)-one"},
+    "BrCCCCBr": {"ko": "1,4-다이브로모뷰테인", "en": "1,4-dibromobutane"},
+    "O=C1CCc2ccc(OCCCCBr)cc2N1": {"ko": "7-(4-브로모뷰톡시)-3,4-다이하이드로퀴놀린-2(1H)-온", "en": "7-(4-bromobutoxy)-3,4-dihydroquinolin-2(1H)-one"},
+    "Clc1cccc(N2CCNCC2)c1Cl": {"ko": "1-(2,3-다이클로로페닐)피페라진", "en": "1-(2,3-dichlorophenyl)piperazine"},
+    "O=c1ccc2ccc(OCCCCN3CCN(c4cccc5sccc45)CC3)cc2[nH]1": {"ko": "브렉스피프라졸", "en": "brexpiprazole"},
+    "CCO": {"ko": "에탄올", "en": "ethanol"},
+    "O=C(O[K])O[K]": {"ko": "탄산칼륨", "en": "potassium carbonate", "note": "ASKCOS 연결형 표기"},
+    "O=C([O-])[O-].[K+].[K+]": {"ko": "탄산칼륨", "en": "potassium carbonate", "note": "Parrot 이온 분리형 표기"},
+    "O=C([O-])[O-].[Cs+].[Cs+]": {"ko": "탄산세슘", "en": "cesium carbonate"},
+    "O": {"ko": "물", "en": "water"},
+    "CC(=O)N(C)C": {"ko": "DMAc", "en": "N,N-dimethylacetamide"},
+    "CN(C)C=O": {"ko": "DMF", "en": "N,N-dimethylformamide"},
+    "CC#N": {"ko": "아세토나이트릴", "en": "acetonitrile"},
+    "[Na]I": {"ko": "요오드화 나트륨", "en": "sodium iodide"},
+    "CCN(CC)CC": {"ko": "트라이에틸아민", "en": "triethylamine"},
+    "ClC(Cl)Cl": {"ko": "클로로폼", "en": "chloroform"},
+    "O=C([O-])O.[Na+]": {"ko": "탄산수소나트륨", "en": "sodium bicarbonate"}
+  },
+  "reaction_classes": {
+    "williamson_ether_synthesis": "윌리엄슨 에터 합성",
+    "amine_n_alkylation": "아민 N-알킬화"
+  }
+}

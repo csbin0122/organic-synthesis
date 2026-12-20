@@ -1,0 +1,19 @@
+{
+  "model": "C:\\Users\\DS\\Downloads\\chemistry_ai_tools\\repos\\drfp\\models\\buchwald-hartwig-xgb-model.json",
+  "results": [
+    {
+      "step_id": "step1",
+      "reaction_smiles": "O=C1CCc2ccc(O)cc2N1.BrCCCCBr>>O=C1CCc2ccc(OCCCCBr)cc2N1",
+      "raw_model_output_percent": 61.5,
+      "applicable_as_yield_prediction": false,
+      "reason": "에터 형성 (Buchwald-Hartwig 아님)"
+    },
+    {
+      "step_id": "step2",
+      "reaction_smiles": "Clc1cccc(N2CCNCC2)c1Cl.O=C1CCc2ccc(OCCCCBr)cc2N1>>O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+      "raw_model_output_percent": 62.2,
+      "applicable_as_yield_prediction": false,
+      "reason": "아민 N-알킬화 (Buchwald-Hartwig 아님)"
+    }
+  ]
+}

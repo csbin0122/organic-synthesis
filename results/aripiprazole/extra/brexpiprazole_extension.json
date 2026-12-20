@@ -1,0 +1,23 @@
+{
+  "reference_drug": "aripiprazole",
+  "extended_drug": "brexpiprazole",
+  "extended_drug_ko": "브렉스피프라졸",
+  "extended_drug_description": "아리피프라졸과 구조적으로 유사한 후속 비정형 항정신병 약물(알츠하이머 치매 관련 초조 최초 FDA 승인)",
+  "extended_drug_smiles": "O=c1ccc2ccc(OCCCCN3CCN(c4cccc5sccc45)CC3)cc2[nH]1",
+  "morgan_tanimoto_similarity_r2": 0.4342,
+  "buchwald_hartwig_step": "Brc1cccc2sccc12.N1CCNCC1>>c1cc2ccsc2c(N2CCNCC2)c1",
+  "yieldbert_yield_percent": 57.55,
+  "drfp_xgb_yield_percent": 50.47,
+  "model_disagreement_comparison": {
+    "aripiprazole_step1_gap_pp": 10.40,
+    "aripiprazole_step2_gap_pp": 29.32,
+    "brexpiprazole_bh_gap_pp": 7.08,
+    "interpretation": "학습 범위 밖인 아리피프라졸 2단계에서는 Yield-BERT(32.88%)와 DRFP+XGBoost(62.20%)의 출력 차이가 29.32 %p로 크게 나타난 반면, Buchwald-Hartwig 반응 유형인 브렉스피프라졸 단일 사례에서는 7.08 %p로 작게 관찰되었다. 다만 단일 사례 1건만으로 예측 일관성 회복이나 정확도를 일반화할 수 없으며, 브렉스피프라졸 Yield-BERT 출력값(57.55%)은 정규화 원시 출력이 별도 기록되지 않았고 대조군 B 실측값(57.55%)과 동일하므로 재추론 검증이 필요한 참고값으로만 다룬다."
+  },
+  "reaction_type_in_domain": true,
+  "substrate_space_note": "Buchwald-Hartwig HTE 학습 데이터는 제한된 아민·아릴 할라이드 중심이므로 피페라진(2차 고리형 아민)과 벤조[b]티오펜 브로마이드 조합은 기질 공간 외삽 한계가 존재한다.",
+  "input_composition_complete": false,
+  "applicable_as_yield_prediction": false,
+  "applicability_status": "부분 적용(반응 유형 범위 내, 기질 외삽 한계 및 조건 성분 미입력)",
+  "notes": "브렉스피프라졸의 벤조[b]티오펜-피페라진 C-N 결합 형성은 반응 유형상 Buchwald-Hartwig 커플링에 해당하나, 촉매·리간드·염기 조건 성분이 빠졌고 피페라진 2차 아민 기질의 외삽 한계가 존재한다. 또한 Yield-BERT 출력값(57.55%)은 정규화 원시 출력이 미기록되어 있으며 대조군 B 실측값과 동일해 추가 재추론 확인이 필요한 단일 참고값으로만 구분한다."
+}

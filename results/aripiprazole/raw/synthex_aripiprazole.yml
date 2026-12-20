@@ -1,0 +1,19 @@
+format_version: synthex-config-1.0
+profile: manuscript
+
+llm:
+  provider: solar
+  model: solar-pro4
+  timeout_seconds: 300
+  max_attempts: 3
+  thinking_level: medium
+
+agents:
+  strategy_count: 1
+  route_step_limit: 5
+  route_proposal_attempts: 3
+  edit_iteration_limit: 2
+  editor_turn_limit: 30
+
+completion:
+  enabled: false

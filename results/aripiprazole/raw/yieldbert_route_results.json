@@ -1,0 +1,44 @@
+{
+  "checkpoint": "C:\\Users\\DS\\Downloads\\chemistry_ai_tools\\repos\\rxn_yields-master\\trained_models\\buchwald_hartwig\\FullCV_01_split_2768\\checkpoint-1730-epoch-10",
+  "train_mean_percent": 32.70961316731369,
+  "train_std_percent": 27.162499161167496,
+  "in_domain_controls": [
+    {
+      "label": "A",
+      "true_percent": 73.14,
+      "predicted_percent": 83.52,
+      "abs_error_pp": 10.38
+    },
+    {
+      "label": "B",
+      "true_percent": 57.55,
+      "predicted_percent": 52.44,
+      "abs_error_pp": 5.11
+    },
+    {
+      "label": "C",
+      "true_percent": 27.05,
+      "predicted_percent": 56.7,
+      "abs_error_pp": 29.65
+    }
+  ],
+  "results": [
+    {
+      "step_id": "step1",
+      "reaction_smiles": "O=C1CCc2ccc(O)cc2N1.BrCCCCBr>>O=C1CCc2ccc(OCCCCBr)cc2N1",
+      "normalized_model_output": 0.6769,
+      "raw_model_output_percent": 51.1,
+      "applicable_as_yield_prediction": false,
+      "reason": "에터 형성 (Buchwald-Hartwig 아님)"
+    },
+    {
+      "step_id": "step2",
+      "reaction_smiles": "Clc1cccc(N2CCNCC2)c1Cl.O=C1CCc2ccc(OCCCCBr)cc2N1>>O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+      "normalized_model_output": 0.0061,
+      "raw_model_output_percent": 32.88,
+      "applicable_as_yield_prediction": false,
+      "reason": "아민 N-알킬화 (Buchwald-Hartwig 아님)"
+    }
+  ],
+  "brexpiprazole_bh_percent": 57.55
+}

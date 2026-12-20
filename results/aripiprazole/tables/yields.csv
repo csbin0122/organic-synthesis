@@ -1,0 +1,3 @@
+﻿단계,Yield-BERT 출력,DRFP 출력(%),Yield-BERT 적용 가능,DRFP 적용 가능,판정 사유
+1,51.1,61.5,아니오,아니오,에터 형성 (Buchwald-Hartwig 아님)
+2,32.88,62.2,아니오,아니오,아민 N-알킬화 (Buchwald-Hartwig 아님)

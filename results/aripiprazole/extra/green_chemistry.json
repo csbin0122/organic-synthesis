@@ -1,0 +1,32 @@
+{
+  "method": "표준 IUPAC 원자량 기준 화학량론적 원자 경제성(Atom Economy = 생성물 분자량 / 반응물 분자량 합 × 100)",
+  "steps": [
+    {
+      "step": 1,
+      "reaction": "윌리엄슨 에터 합성",
+      "reactants_formula": "C9H9NO2 + C4H8Br2",
+      "reactants_mw_sum": 379.10,
+      "product_formula": "C13H16BrNO2",
+      "product_mw": 298.18,
+      "byproduct": "HBr (80.91 g/mol)",
+      "atom_economy_percent": 78.66
+    },
+    {
+      "step": 2,
+      "reaction": "아민 N-알킬화",
+      "reactants_formula": "C10H12Cl2N2 + C13H16BrNO2",
+      "reactants_mw_sum": 529.30,
+      "product_formula": "C23H27Cl2N3O2",
+      "product_mw": 448.39,
+      "byproduct": "HBr (80.91 g/mol)",
+      "atom_economy_percent": 84.71
+    }
+  ],
+  "overall": {
+    "starting_materials_mw_sum": 610.22,
+    "target_product_mw": 448.39,
+    "total_byproduct": "2 HBr (161.82 g/mol)",
+    "overall_atom_economy_percent": 73.48,
+    "note": "두 단계 모두 브로민화수소(HBr) 이탈만 수반해 전체 원자 경제성이 73.48%로 양호하나, 실제 공정에서는 염기 중화 부산물(KBr 등) 및 브로마이드 폐액 분리 처리가 필요하다."
+  }
+}

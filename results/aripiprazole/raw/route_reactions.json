@@ -1,0 +1,51 @@
+{
+  "target_smiles": "O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+  "steps": [
+    {
+      "reaction_smiles": "O=C1CCc2ccc(O)cc2N1.BrCCCCBr>>O=C1CCc2ccc(OCCCCBr)cc2N1",
+      "reactants": [
+        {
+          "smiles": "O=C1CCc2ccc(O)cc2N1",
+          "in_stock": true
+        },
+        {
+          "smiles": "BrCCCCBr",
+          "in_stock": true
+        }
+      ],
+      "products": [
+        {
+          "smiles": "O=C1CCc2ccc(OCCCCBr)cc2N1"
+        }
+      ],
+      "policy_probability": 0.9379000067710876,
+      "template_code": 30030,
+      "classification": "0.0 Unrecognized",
+      "forward_step": 1,
+      "id": "step1"
+    },
+    {
+      "reaction_smiles": "Clc1cccc(N2CCNCC2)c1Cl.O=C1CCc2ccc(OCCCCBr)cc2N1>>O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+      "reactants": [
+        {
+          "smiles": "Clc1cccc(N2CCNCC2)c1Cl",
+          "in_stock": true
+        },
+        {
+          "smiles": "O=C1CCc2ccc(OCCCCBr)cc2N1",
+          "in_stock": false
+        }
+      ],
+      "products": [
+        {
+          "smiles": "O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1"
+        }
+      ],
+      "policy_probability": 0.3140999972820282,
+      "template_code": 11595,
+      "classification": "0.0 Unrecognized",
+      "forward_step": 2,
+      "id": "step2"
+    }
+  ]
+}

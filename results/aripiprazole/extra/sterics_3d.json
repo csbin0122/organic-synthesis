@@ -1,0 +1,18 @@
+{
+  "smiles": "O=C1CCc2ccc(OCCCCBr)cc2N1",
+  "center_atom_idx": 12,
+  "leaving_atom_idx": 13,
+  "leaving_symbol": "Br",
+  "num_conformers": 15,
+  "approach_distance_A": 3.0,
+  "probe_radius_A": 3.5,
+  "mean_crowding_atoms": 3.93,
+  "min_crowding_atoms": 2,
+  "max_crowding_atoms": 12,
+  "mean_closest_atom_A": 1.83,
+  "min_closest_atom_A": 1.26,
+  "direct_bonded_atoms_excluded": true,
+  "distance_measured_from": "이탈기(Br) 결합 반대 방향 3.0 Å 배면 접근 지점(backside approach point)에서 비결합 원자까지의 거리",
+  "accessibility_threshold_rule": "평균 혼잡 원자 수 2.0개 미만 열려 있음, 2.0개 이상 부분 가려짐",
+  "accessibility": "부분 가려짐"
+}

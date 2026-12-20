@@ -1,0 +1,7 @@
+﻿모델,역할,실행 여부,저장소,비고
+AiZynthFinder,합성 경로,실행 완료,https://github.com/MolecularAI/aizynthfinder,"USPTO expansion/filter policy + ZINC stock, 2단계 solved 경로 채택"
+SynthEx,합성 경로,실행 완료,https://github.com/schwallergroup/synthex/tree/submission,"strategies·routes 완료, reviewed_routes 단계에서 ToolCall arguments dict ValidationError로 실패 (manifest.json 보존)"
+ASKCOS context_recommender,합성 조건,실행 완료,https://gitlab.com/mlpds_mit/askcosv2/context_recommender,"step1, step2 각각 top-3 수집 완료"
+Parrot,합성 조건,실행 완료,https://github.com/wangxr0526/Parrot,"configs/config_inference_use_uspto.yaml, 온도 미예측"
+Yield-BERT (rxn_yields),산출율(수율),실행 완료,https://github.com/rxn4chemistry/rxn_yields,"FullCV_01_split_2768/checkpoint-1730-epoch-10, 두 단계 모두 적용 범위 밖"
+DRFP + XGBoost,산출율(수율),실행 완료,https://github.com/reymond-group/drfp,"2048-bit DRFP + buchwald-hartwig-xgb-model.json, 두 단계 모두 적용 범위 밖"

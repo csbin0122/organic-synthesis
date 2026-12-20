@@ -1,0 +1,22 @@
+{
+  "molecule": "7-하이드록시-3,4-다이하이드로퀴놀린-2(1H)-온",
+  "smiles": "O=C1CCc2ccc(O)cc2N1",
+  "mopac_version": "23.2.5",
+  "method": "PM6 OPT PKA CHARGE=0",
+  "charges_check": "NO CHARGES FOUND (정상)",
+  "oh_hydrogen_atom_index": 19,
+  "calculated_pka_pm6": 8.860,
+  "recommended_base": "K2CO3 (탄산칼륨)",
+  "base_conjugate_acid": "HCO3-",
+  "conjugate_acid_pka_ref": 10.3,
+  "delta_pka": 1.44,
+  "deprotonation_feasible": true,
+  "final_heat_of_formation_kcal_mol": -76.29,
+  "final_heat_of_formation_kj_mol": -319.21,
+  "ionization_potential_ev": 8.878,
+  "homo_ev": -8.878,
+  "lumo_ev": -0.268,
+  "homo_lumo_gap_ev": 8.610,
+  "interpretation": "기질 페놀성 O-H의 PM6 추정 pKa(8.860)가 탄산칼륨 짝산 HCO3- 참고 pKa(10.3)보다 1.44 낮아 정성적 1차 지표상 탈양성자화가 가능할 것으로 보인다. 다만 PM6 pKa는 수용액 기준 반경험적 추정값이므로 비수용매(에탄올) 효과와 반경험적 오차 범위를 고려한 실험적 확인이 필요하다.",
+  "homo_lumo_interpretation": "중성 기질의 기준 전자 구조 값은 HOMO -8.878 eV, LUMO -0.268 eV(에너지 갭 8.610 eV, 생성열 -76.29 kcal/mol)로 산출되었다. 페놀·페녹사이드 음이온 대조 계산 없이는 전자 주개 활성 변화를 정량 단정할 수 없으며, 탈양성자화 후 친핵성 변화 검증을 위해 음이온 상태의 추가 MOPAC 계산이 필요하다."
+}

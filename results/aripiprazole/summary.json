@@ -1,0 +1,429 @@
+{
+  "target": {
+    "name": "aripiprazole",
+    "name_ko": "아리피프라졸",
+    "smiles": "O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+    "cas": "129722-12-9",
+    "selection_reason": "1) 평소 알츠하이머병(Alzheimer's disease) 및 치매 관련 증상 치료제에 깊은 관심을 가지고 있어, 알츠하이머 관련 중추신경계(CNS) 약물의 합성 전략을 본 유기합성학 프로젝트에서 심층적으로 탐구하고자 하였다. 2) 알츠하이머 치매 관련 초조(Agitation) 증상 치료제로 최초 FDA 승인을 받은 후속 비정형 항정신병 약물인 브렉스피프라졸(Brexpiprazole)은 조현병·양극성 장애 상용 선도 약물인 아리피프라졸(Aripiprazole, 해당 적응증 미승인 선도 골격)의 핵심 퀴놀리논–부톡시–피페라진 골격을 유지하면서 2,3-다이클로로페닐 고리를 벤조[b]티오펜 고리로 개량해 개발된 후속 유도체이다. 이에 선도 골격인 아리피프라졸을 메인 표적으로 삼아 아릴 에터(C–O) 형성과 아민 N-알킬화(C–N)의 2단계 경로 및 페놀성 O–H의 MOPAC PM6 pKa·HOMO-LUMO 특성을 정밀 검증하고, 심화 분석에서 후속 신약 브렉스피프라졸의 벤조[b]티오펜–피페라진 Buchwald–Hartwig 커플링 단계로 확장 비교하였다. 3) 이 탐구는 선도 약물(SN2 기반)에서 후속 알츠하이머 치매 초조 증상 신약(팔라듐 촉매 C–N 교차결합 포함)으로 골격이 진화할 때 AI 합성·수율 모델의 적용 범위(Applicability Domain)가 어떻게 달라지는지 실증적으로 규명하며, AI 예측을 양자화학·물성·3D 입체 접근성 및 원자 경제성으로 교차 검증함으로써 향후 CNS 신약 후보물질의 합리적 합성 공정 설계를 위한 재현 가능한 워크플로의 가능성과 한계를 제시하는 데 의의가 있다."
+  },
+  "route": {
+    "target_smiles": "O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+    "target_in_original_stock": false,
+    "statistics": {
+      "target": "O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+      "search_time": 7.1500935554504395,
+      "first_solution_time": 1.06581711769104,
+      "first_solution_iteration": 3,
+      "number_of_nodes": 635,
+      "max_transforms": 6,
+      "max_children": 42,
+      "number_of_routes": 221,
+      "number_of_solved_routes": 27,
+      "top_score": 0.994039853898894,
+      "is_solved": true,
+      "number_of_steps": 2,
+      "number_of_precursors": 3,
+      "number_of_precursors_in_stock": 3,
+      "precursors_in_stock": "Clc1cccc(N2CCNCC2)c1Cl, BrCCCCBr, O=C1CCc2ccc(O)cc2N1",
+      "precursors_not_in_stock": "",
+      "precursors_availability": "zinc;zinc;zinc",
+      "policy_used_counts": {
+        "uspto": 634
+      },
+      "profiling": {
+        "expansion_calls": 434,
+        "reactants_generations": 1736,
+        "iterations": 100
+      }
+    },
+    "route_count": 9,
+    "steps": [
+      {
+        "forward_step": 1,
+        "id": "step1",
+        "reaction_smiles": "O=C1CCc2ccc(O)cc2N1.BrCCCCBr>>O=C1CCc2ccc(OCCCCBr)cc2N1",
+        "reaction_class": "williamson_ether_synthesis",
+        "reaction_class_ko": "윌리엄슨 에터 합성",
+        "reactants": [
+          {
+            "smiles": "O=C1CCc2ccc(O)cc2N1",
+            "name_ko": "7-하이드록시-3,4-다이하이드로퀴놀린-2(1H)-온",
+            "stock": "ZINC"
+          },
+          {
+            "smiles": "BrCCCCBr",
+            "name_ko": "1,4-다이브로모뷰테인",
+            "stock": "ZINC"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "O=C1CCc2ccc(OCCCCBr)cc2N1",
+            "name_ko": "7-(4-브로모뷰톡시)-3,4-다이하이드로퀴놀린-2(1H)-온"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.9379,
+        "template_label": "0.0 Unrecognized"
+      },
+      {
+        "forward_step": 2,
+        "id": "step2",
+        "reaction_smiles": "Clc1cccc(N2CCNCC2)c1Cl.O=C1CCc2ccc(OCCCCBr)cc2N1>>O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+        "reaction_class": "amine_n_alkylation",
+        "reaction_class_ko": "아민 N-알킬화",
+        "reactants": [
+          {
+            "smiles": "Clc1cccc(N2CCNCC2)c1Cl",
+            "name_ko": "1-(2,3-다이클로로페닐)피페라진",
+            "stock": "ZINC"
+          },
+          {
+            "smiles": "O=C1CCc2ccc(OCCCCBr)cc2N1",
+            "name_ko": "7-(4-브로모뷰톡시)-3,4-다이하이드로퀴놀린-2(1H)-온",
+            "stock": "앞 단계 생성물"
+          }
+        ],
+        "products": [
+          {
+            "smiles": "O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+            "name_ko": "아리피프라졸"
+          }
+        ],
+        "policy_name": "uspto",
+        "policy_probability": 0.3141,
+        "template_label": "0.0 Unrecognized"
+      }
+    ]
+  },
+  "conditions": {
+    "step1": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "CCO",
+              "name_ko": "에탄올"
+            },
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            }
+          ],
+          "temperature_K": 311.22,
+          "temperature_C": 38.07,
+          "score": 0.02127,
+          "review_flags": []
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "O",
+              "name_ko": "물"
+            },
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            },
+            {
+              "smiles": "CC(=O)N(C)C",
+              "name_ko": "DMAc"
+            }
+          ],
+          "temperature_K": 315.42,
+          "temperature_C": 42.27,
+          "score": 0.00868,
+          "review_flags": []
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            {
+              "smiles": "O",
+              "name_ko": "물"
+            },
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            }
+          ],
+          "temperature_K": 317.33,
+          "temperature_C": 44.18,
+          "score": 0.00839,
+          "review_flags": []
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "solvent1": {
+              "smiles": "CCO",
+              "name_ko": "에탄올"
+            },
+            "reagent1": {
+              "smiles": "O=C([O-])[O-].[K+].[K+]",
+              "name_ko": "탄산칼륨"
+            }
+          },
+          "score": -1.8341
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "solvent1": {
+              "smiles": "CCO",
+              "name_ko": "에탄올"
+            },
+            "reagent1": {
+              "smiles": "O=C([O-])[O-].[Cs+].[Cs+]",
+              "name_ko": "탄산세슘"
+            }
+          },
+          "score": -1.9751
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "solvent1": {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            "reagent1": {
+              "smiles": "O=C([O-])[O-].[K+].[K+]",
+              "name_ko": "탄산칼륨"
+            }
+          },
+          "score": -3.2278
+        }
+      ]
+    },
+    "step2": {
+      "askcos": [
+        {
+          "rank": 1,
+          "components": [
+            {
+              "smiles": "CC#N",
+              "name_ko": "아세토나이트릴"
+            },
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            },
+            {
+              "smiles": "[Na]I",
+              "name_ko": "요오드화 나트륨"
+            }
+          ],
+          "temperature_K": 309.81,
+          "temperature_C": 36.66,
+          "score": 0.02056,
+          "review_flags": []
+        },
+        {
+          "rank": 2,
+          "components": [
+            {
+              "smiles": "CC#N",
+              "name_ko": "아세토나이트릴"
+            },
+            {
+              "smiles": "CCN(CC)CC",
+              "name_ko": "트라이에틸아민"
+            },
+            {
+              "smiles": "[Na]I",
+              "name_ko": "요오드화 나트륨"
+            }
+          ],
+          "temperature_K": 314.83,
+          "temperature_C": 41.68,
+          "score": 0.00738,
+          "review_flags": []
+        },
+        {
+          "rank": 3,
+          "components": [
+            {
+              "smiles": "CC#N",
+              "name_ko": "아세토나이트릴"
+            },
+            {
+              "smiles": "O=C(O[K])O[K]",
+              "name_ko": "탄산칼륨"
+            },
+            {
+              "smiles": "ClC(Cl)Cl",
+              "name_ko": "클로로폼"
+            },
+            {
+              "smiles": "[Na]I",
+              "name_ko": "요오드화 나트륨"
+            }
+          ],
+          "temperature_K": 312.06,
+          "temperature_C": 38.91,
+          "score": 0.00559,
+          "review_flags": []
+        }
+      ],
+      "parrot": [
+        {
+          "rank": 1,
+          "slots": {
+            "solvent1": {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            "reagent1": {
+              "smiles": "CCN(CC)CC",
+              "name_ko": "트라이에틸아민"
+            }
+          },
+          "score": -2.002
+        },
+        {
+          "rank": 2,
+          "slots": {
+            "solvent1": {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            },
+            "reagent1": {
+              "smiles": "O=C([O-])O.[Na+]",
+              "name_ko": "탄산수소나트륨"
+            }
+          },
+          "score": -2.6997
+        },
+        {
+          "rank": 3,
+          "slots": {
+            "solvent1": {
+              "smiles": "CN(C)C=O",
+              "name_ko": "DMF"
+            }
+          },
+          "score": -2.9365
+        }
+      ]
+    }
+  },
+  "yields": {
+    "yieldbert": [
+      {
+        "step_id": "step1",
+        "reaction_smiles": "O=C1CCc2ccc(O)cc2N1.BrCCCCBr>>O=C1CCc2ccc(OCCCCBr)cc2N1",
+        "normalized_model_output": 0.6769,
+        "raw_model_output_percent": 51.1,
+        "applicable_as_yield_prediction": false,
+        "reason": "에터 형성 (Buchwald-Hartwig 아님)"
+      },
+      {
+        "step_id": "step2",
+        "reaction_smiles": "Clc1cccc(N2CCNCC2)c1Cl.O=C1CCc2ccc(OCCCCBr)cc2N1>>O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+        "normalized_model_output": 0.0061,
+        "raw_model_output_percent": 32.88,
+        "applicable_as_yield_prediction": false,
+        "reason": "아민 N-알킬화 (Buchwald-Hartwig 아님)"
+      }
+    ],
+    "drfp": [
+      {
+        "step_id": "step1",
+        "reaction_smiles": "O=C1CCc2ccc(O)cc2N1.BrCCCCBr>>O=C1CCc2ccc(OCCCCBr)cc2N1",
+        "raw_model_output_percent": 61.5,
+        "applicable_as_yield_prediction": false,
+        "reason": "에터 형성 (Buchwald-Hartwig 아님)"
+      },
+      {
+        "step_id": "step2",
+        "reaction_smiles": "Clc1cccc(N2CCNCC2)c1Cl.O=C1CCc2ccc(OCCCCBr)cc2N1>>O=C1CCc2ccc(OCCCCN3CCN(c4cccc(Cl)c4Cl)CC3)cc2N1",
+        "raw_model_output_percent": 62.2,
+        "applicable_as_yield_prediction": false,
+        "reason": "아민 N-알킬화 (Buchwald-Hartwig 아님)"
+      }
+    ],
+    "checks": {
+      "yieldbert": {
+        "in_domain_controls": [
+          {
+            "label": "A",
+            "true_percent": 73.14,
+            "predicted_percent": 83.52,
+            "abs_error_pp": 10.38
+          },
+          {
+            "label": "B",
+            "true_percent": 57.55,
+            "predicted_percent": 52.44,
+            "abs_error_pp": 5.11
+          },
+          {
+            "label": "C",
+            "true_percent": 27.05,
+            "predicted_percent": 56.7,
+            "abs_error_pp": 29.65
+          }
+        ]
+      }
+    }
+  },
+  "models": [
+    {
+      "name": "AiZynthFinder",
+      "role": "합성 경로",
+      "repo": "https://github.com/MolecularAI/aizynthfinder",
+      "executed": true,
+      "env": "aizynthfinder-py311",
+      "notes": "USPTO expansion/filter policy + ZINC stock, 2단계 solved 경로 채택"
+    },
+    {
+      "name": "SynthEx",
+      "role": "합성 경로",
+      "repo": "https://github.com/schwallergroup/synthex/tree/submission",
+      "executed": true,
+      "env": "synthex-py311 (Solar Pro 4 API)",
+      "notes": "strategies·routes 완료, reviewed_routes 단계에서 ToolCall arguments dict ValidationError로 실패 (manifest.json 보존)"
+    },
+    {
+      "name": "ASKCOS context_recommender",
+      "role": "합성 조건",
+      "repo": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+      "executed": true,
+      "env": "Docker (localhost:9901/api/v2/condition/FP)",
+      "notes": "step1, step2 각각 top-3 수집 완료"
+    },
+    {
+      "name": "Parrot",
+      "role": "합성 조건",
+      "repo": "https://github.com/wangxr0526/Parrot",
+      "executed": true,
+      "env": "parrot-py310",
+      "notes": "configs/config_inference_use_uspto.yaml, 온도 미예측"
+    },
+    {
+      "name": "Yield-BERT (rxn_yields)",
+      "role": "산출율(수율)",
+      "repo": "https://github.com/rxn4chemistry/rxn_yields",
+      "executed": true,
+      "env": "parrot-py310 (rxnfp)",
+      "notes": "FullCV_01_split_2768/checkpoint-1730-epoch-10, 두 단계 모두 적용 범위 밖"
+    },
+    {
+      "name": "DRFP + XGBoost",
+      "role": "산출율(수율)",
+      "repo": "https://github.com/reymond-group/drfp",
+      "executed": true,
+      "env": "drfp-py311",
+      "notes": "2048-bit DRFP + buchwald-hartwig-xgb-model.json, 두 단계 모두 적용 범위 밖"
+    }
+  ]
+}

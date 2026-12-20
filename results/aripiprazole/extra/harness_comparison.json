@@ -1,0 +1,90 @@
+{
+  "model": "solar-pro4",
+  "target": "aripiprazole",
+  "skill_tuning_history": [
+    {
+      "version": "v1",
+      "harness": "OpenCode",
+      "lines": 243,
+      "check_numbers_checked": 98,
+      "check_numbers_ungrounded": 9,
+      "key_changes": "초기 지침(소수 반올림·미근거 끓는점 억제 규칙 미흡, 8.1~8.5 소제목 사용, fig4 누락, 완료 점검 본문 유입)"
+    },
+    {
+      "version": "v2",
+      "harness": "OpenCode",
+      "lines": 199,
+      "check_numbers_checked": 89,
+      "check_numbers_ungrounded": 0,
+      "key_changes": "임의 반올림·외부 수치 금지, 번호 없는 소제목, 그림 5종 삽입 강제, 중성 친핵체 및 C13 통일, 완료 점검 본문 제외"
+    },
+    {
+      "version": "v3",
+      "harness": "OpenCode",
+      "reasoning_effort": "medium",
+      "key_changes": "모델명(upstage/solar-pro4)·추론 레벨(medium) 재현 명세 추가, 검증 참고문헌(references.md, 12편) 및 [1]~[12] 인용 도입, 논문식 학술 평서체 통일, 마크다운 제목(#/##/###) 강제, 그림 번호 1-A~8 순차 정렬, 추가 Plot 4종 및 원자 경제성·공정 리스크·적용 범위 표 반영"
+    }
+  ],
+  "harnesses": [
+    {
+      "name": "OpenCode",
+      "environment": "Windows PowerShell",
+      "api_setup": "Upstage API 기본 호환(추가 compat 설정 불필요)",
+      "shell_tool_behavior": "Windows shell에서 python 실행 시 stdout 미수신(외부 PowerShell로 검증 분리), 영문 경로·단독 쓰기 지시로 안정 생성",
+      "output_file": "report/report_opencode_v2.md",
+      "lines": 199,
+      "bytes": 18249,
+      "tables_count": 7,
+      "figures_embedded": 5,
+      "check_numbers_checked_raw": 94,
+      "check_numbers_ungrounded_raw": 0,
+      "check_numbers_checked_clean": 89,
+      "check_numbers_ungrounded_clean": 0,
+      "chemical_hallucinations": 0,
+      "skill_rule_compliance": "최상 (완료 점검 본문 미유입, 수평선 미사용, 반응 중심 C13 통일, 오타 없음)",
+      "strengths": "간결한 서술, 가장 높은 형식·금지 규칙 준수율, 수치 검증 0건 통과",
+      "weaknesses": "Windows shell Python stdout 미수신, 8절 상위 제목 생략"
+    },
+    {
+      "name": "Pi (v1.10.0)",
+      "environment": "Windows PowerShell + Portable Git Bash",
+      "api_setup": "기본 openai-completions 요청의 store 파라미터로 HTTP 400 오류 발생, models.json에 supportsStore: false 및 supportsDeveloperRole: false 추가 후 정상 동작",
+      "shell_tool_behavior": "첫 시도에서 report_pi.md 파일 생성까지 안정적으로 완료",
+      "output_file": "report/report_pi.md",
+      "lines": 237,
+      "bytes": 25171,
+      "tables_count": 7,
+      "figures_embedded": 5,
+      "check_numbers_checked_raw": 126,
+      "check_numbers_ungrounded_raw": 5,
+      "check_numbers_checked_clean": 121,
+      "check_numbers_ungrounded_clean": 0,
+      "check_numbers_ungrounded_note": "원본 스크립트 검출 5건은 모두 이미지 너비 표기 {width=80%}의 숫자 80이며, 실제 화학·모델 수치 환각은 0건",
+      "chemical_hallucinations": 0,
+      "skill_rule_compliance": "보통 (## 8 계층 유지, 다만 완료 점검 본문 유입·요약 중복·번호_of_routes 오타·C12/C13 혼용)",
+      "strengths": "원시 통계 수치 커버리지 우수(121개), 첫 시도 파일 생성 안정성 높음",
+      "weaknesses": "Upstage API 호환성 수동 설정 필요, 세부 문체·금지 규칙 일부 누락"
+    },
+    {
+      "name": "Feynman",
+      "environment": "Windows PowerShell (feynman -p 비대화 실행)",
+      "api_setup": "Pi 엔진 기반으로 동일한 supportsStore: false 및 supportsDeveloperRole: false 설정 필요",
+      "shell_tool_behavior": "초기 실행에서 기존 report.md를 복사·일부 변형(근거 없는 비용 분석 삽입)하는 성향 관찰; 기존 보고서 격리 후 백지 상태에서 단독 실행 시 정상 신규 생성",
+      "output_file": "report/report_feynman.md",
+      "lines": 264,
+      "bytes": 27088,
+      "tables_count": 10,
+      "figures_embedded": 5,
+      "check_numbers_checked_raw": 135,
+      "check_numbers_ungrounded_raw": 5,
+      "check_numbers_checked_clean": 130,
+      "check_numbers_ungrounded_clean": 0,
+      "check_numbers_ungrounded_note": "원본 스크립트 검출 5건은 모두 이미지 너비 표기 {width=80%}의 숫자 80이며, 실제 화학·모델 수치 환각은 0건",
+      "chemical_hallucinations": 0,
+      "skill_rule_compliance": "보통 (표 10개로 구조화 최우수, 다만 --- 수평선·완료 점검 유입, 파일명 노출, C13=Br 오기 및 브렉스피프라졸 골격 대체 오기 발생)",
+      "strengths": "3종 중 최다 검증 수치 인용(130개) 및 8절까지 포함한 표 10개 구조화 우수",
+      "weaknesses": "기존 파일 존재 시 복사 편향, 세부 금지 규칙 위반 및 화학 세부 서술 오기 2건"
+    }
+  ],
+  "summary": "동일한 SKILL.md(v2)와 Solar Pro 4로 OpenCode, Pi 1.10.0, Feynman 3종 하네스를 비교한 결과, 세 하네스 모두 실제 화학·모델 수치 환각은 0건이었다. 형식·금지 규칙 준수도와 정확성에서는 OpenCode(199줄, 89개 수치)가 가장 안정적이었고, 첫 실행 파일 생성 안정성에서는 Pi 1.10.0(237줄, 121개 수치)이, 원시 수치 커버리지와 표 구조화에서는 Feynman(264줄, 130개 수치, 표 10개)이 강점을 보였다. 최종 제출 보고서는 가장 높은 규칙 준수도를 보인 OpenCode에 논문식 문체와 추가 시각화를 보강한 SKILL.md v3를 적용해 생성했다."
+}

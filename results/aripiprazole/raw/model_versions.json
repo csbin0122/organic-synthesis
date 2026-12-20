@@ -1,0 +1,52 @@
+{
+  "models": [
+    {
+      "name": "AiZynthFinder",
+      "role": "합성 경로",
+      "repo": "https://github.com/MolecularAI/aizynthfinder",
+      "executed": true,
+      "env": "aizynthfinder-py311",
+      "notes": "USPTO expansion/filter policy + ZINC stock, 2단계 solved 경로 채택"
+    },
+    {
+      "name": "SynthEx",
+      "role": "합성 경로",
+      "repo": "https://github.com/schwallergroup/synthex/tree/submission",
+      "executed": true,
+      "env": "synthex-py311 (Solar Pro 4 API)",
+      "notes": "strategies·routes 완료, reviewed_routes 단계에서 ToolCall arguments dict ValidationError로 실패 (manifest.json 보존)"
+    },
+    {
+      "name": "ASKCOS context_recommender",
+      "role": "합성 조건",
+      "repo": "https://gitlab.com/mlpds_mit/askcosv2/context_recommender",
+      "executed": true,
+      "env": "Docker (localhost:9901/api/v2/condition/FP)",
+      "notes": "step1, step2 각각 top-3 수집 완료"
+    },
+    {
+      "name": "Parrot",
+      "role": "합성 조건",
+      "repo": "https://github.com/wangxr0526/Parrot",
+      "executed": true,
+      "env": "parrot-py310",
+      "notes": "configs/config_inference_use_uspto.yaml, 온도 미예측"
+    },
+    {
+      "name": "Yield-BERT (rxn_yields)",
+      "role": "산출율(수율)",
+      "repo": "https://github.com/rxn4chemistry/rxn_yields",
+      "executed": true,
+      "env": "parrot-py310 (rxnfp)",
+      "notes": "FullCV_01_split_2768/checkpoint-1730-epoch-10, 두 단계 모두 적용 범위 밖"
+    },
+    {
+      "name": "DRFP + XGBoost",
+      "role": "산출율(수율)",
+      "repo": "https://github.com/reymond-group/drfp",
+      "executed": true,
+      "env": "drfp-py311",
+      "notes": "2048-bit DRFP + buchwald-hartwig-xgb-model.json, 두 단계 모두 적용 범위 밖"
+    }
+  ]
+}
